@@ -77,9 +77,7 @@ responsibility for all content.
 ## Citation
 
 The concept DOI for all versions is
-[10.5281/zenodo.22051735](https://doi.org/10.5281/zenodo.22051735), and the
-archived version has version DOI
-[10.5281/zenodo.22051736](https://doi.org/10.5281/zenodo.22051736).
+[10.5281/zenodo.22051735](https://doi.org/10.5281/zenodo.22051735).
 
 ## License
 
