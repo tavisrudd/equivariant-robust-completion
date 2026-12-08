@@ -1,7 +1,6 @@
 # Frobenius-Equivariant Pair Extension and Robust Repair of Eight-Arcs
 
-[![Concept DOI](https://img.shields.io/badge/Concept_DOI-10.5281%2Fzenodo.22051735-blue.svg)](https://doi.org/10.5281/zenodo.22051735) · Originally published 2026-08-22 ([10.5281/zenodo.22051736](https://doi.org/10.5281/zenodo.22051736))
-[![Version DOI](https://img.shields.io/badge/Version_DOI-10.5281%2Fzenodo.22051736-blue.svg)](https://doi.org/10.5281/zenodo.22051736)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22051735-blue.svg)](https://doi.org/10.5281/zenodo.22051735) · Originally published 2026-08-22 ([10.5281/zenodo.22051736](https://doi.org/10.5281/zenodo.22051736))
 
 **Title:** *Frobenius-Equivariant Pair Extension and Robust Repair of
 Eight-Arcs.*
