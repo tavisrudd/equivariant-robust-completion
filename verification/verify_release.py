@@ -17,7 +17,8 @@ from pathlib import Path
 PAPER = Path(__file__).resolve().parents[1]
 SOURCE = "equivariant-robust-completion.tex"
 PDF = PAPER / "equivariant-robust-completion.pdf"
-DOI = "10.5281/zenodo.22051736"
+CONCEPT_DOI = "10.5281/zenodo.22051735"
+V1_DOI = "10.5281/zenodo.22051736"
 CERTIFICATE_REPOSITORY = "https://github.com/tavisrudd/finitegeom-q25-certificates"
 DETERMINISTIC_EPOCH = "1767225600"
 HEX40 = re.compile(r"[0-9a-f]{40}")
@@ -117,10 +118,27 @@ def check_public_surface() -> None:
             )
 
     readme = (PAPER / "README.md").read_text(encoding="utf-8")
+    concept_id = CONCEPT_DOI.rsplit(".", 1)[1]
     require(
-        f"https://doi.org/{DOI}" in readme
-        and "10.5281%2Fzenodo.22051736" in readme,
-        "README DOI badge/link is missing or stale",
+        f"badge/DOI-10.5281%2Fzenodo.{concept_id}-blue.svg" in readme
+        and f"(https://doi.org/{CONCEPT_DOI})" in readme,
+        "README concept-DOI badge is missing or stale",
+    )
+    require(
+        re.search(
+            r"· Originally published \d{4}-\d{2}-\d{2} \(\["
+            + re.escape(V1_DOI)
+            + r"\]\(https://doi\.org/"
+            + re.escape(V1_DOI)
+            + r"\)\)",
+            readme,
+        )
+        is not None,
+        "README 'Originally published' v1 DOI link is missing or stale",
+    )
+    require(
+        "version doi" not in readme.lower(),
+        "README must not carry a version-DOI badge",
     )
     for term in (
         "mir" + "ror",

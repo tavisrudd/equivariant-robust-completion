@@ -1,5 +1,5 @@
 {
-  "content_sha256": "eea37a86b4318a386f19d0908aa97c1ee685824c5787fba299d1b016c2c66140",
+  "content_sha256": "6e9a15a1e0a60f3068c8003cb026d1ecd86dddd2178f8ba94868f89f22eb37bc",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -44,35 +44,35 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "cbb01a9d56b1c780a805e2deea3c6c2212925379dea79e434d72d7ccb32af67c",
+      "sha256": "91acefe6e569c04c415aef07c9a6fefe5df763c805c87ce3ad72a03ad3c42f77",
       "source_blob": null
     },
     {
-      "bytes": 4170,
+      "bytes": 4159,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "9a6fa0eb5fcbe1dc84f94d7195f400d685ec24dbd38284a8d198eeb2396c97fa",
-      "source_blob": "9f7cb2bceb9eb709f490c0562c3a1406e18ef595"
+      "sha256": "c58039c8441df5eddccb699cf7b52b1acda4e7c4869485f0974bd937a2280f6d",
+      "source_blob": "6c154e737cd3fe4c65ef0339abe1ebe3254fbaba"
     },
     {
-      "bytes": 140126,
+      "bytes": 140112,
       "mode": "100644",
       "path": "equivariant-robust-completion.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "ad3e17a9d6e52e515fc59b4ceb6ddd58606ee81d196c4891a3f7b0317cfab0a8",
-      "source_blob": "5e7ceaf3b2fdb195fb6ff864f21db0829565c5d0"
+      "sha256": "b512e6cdde7c1dba3dc13a913ad5b5fad275fc15407072d7d6b34457819ba7bc",
+      "source_blob": "3eb27622166ff68ff5bf2a018e547aecd8df3789"
     },
     {
-      "bytes": 3147,
+      "bytes": 3136,
       "mode": "100644",
       "path": "equivariant-robust-completion.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "3b387f94c3ce6d7f5166a6ce5a826fa0f611a7071b785cd88301a67b7e1ccadb",
-      "source_blob": "ec55ef130f660b25f15bf35311458437c5ccfa98"
+      "sha256": "c57a7f15b9a9e53fc29659238d633bf228723b94371c7d4d77133acf611839af",
+      "source_blob": "3227fb9ff1ed03b6a6a3718564ceeed5f6fbf56b"
     },
     {
       "bytes": 2719,
@@ -147,13 +147,13 @@
       "source_blob": "bb9e73537b80ed471507fed5377801884f8db231"
     },
     {
-      "bytes": 13292,
+      "bytes": 13300,
       "mode": "100644",
       "path": "sections/05-eight-arcs-q25.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "8a0811866de9ca4f604c2358f6e3e4fcc06e85120c6256c230dd6c9cdb7560a5",
-      "source_blob": "83d0bd0d5a154fb62b5ec6ccae25c7f32b598150"
+      "sha256": "9fdc7c57802d3db3e54b9d930fe7c6b725a2af6af626047fb5fc358b2e05845a",
+      "source_blob": "6e98394528e894923c543ef3eeb7289d1a58e46a"
     },
     {
       "bytes": 6722,
@@ -201,13 +201,13 @@
       "source_blob": "edd1dcb51240e6b87d59f1ff2fe14033e2c14a27"
     },
     {
-      "bytes": 8515,
+      "bytes": 9109,
       "mode": "100644",
       "path": "verification/verify_release.py",
       "rewrites": [],
       "role": "verification",
-      "sha256": "80e0196040f4a1827da215794a695d0150e8a2499ae88c67587677f87b60bf94",
-      "source_blob": "d24bf53cd9a5d8747db4abb52014dac0a39228ed"
+      "sha256": "14d910513ce506b4f281201ddaa250faac16485c87f7811d05695905ad015d7d",
+      "source_blob": "031727ed45e42f541e0ab4e4a6b9eaa931d5d299"
     }
   ],
   "github": "tavisrudd/equivariant-robust-completion",
