@@ -5,7 +5,7 @@
 **Title:** *Frobenius-Equivariant Pair Extension and Robust Repair of
 Eight-Arcs.*
 
-[Read the paper (PDF)](equivariant-robust-completion.pdf)
+[Read the paper (PDF)](https://tavisrudd.github.io/equivariant-robust-completion/equivariant-robust-completion.pdf)
 
 ## Results and scope
 
