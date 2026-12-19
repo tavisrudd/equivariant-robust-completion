@@ -21,6 +21,7 @@ CONCEPT_DOI = "10.5281/zenodo.22051735"
 V1_DOI = "10.5281/zenodo.22051736"
 CERTIFICATE_REPOSITORY = "https://github.com/tavisrudd/finitegeom-q25-certificates"
 DETERMINISTIC_EPOCH = "1767225600"
+EVIDENCE_MANIFEST = PAPER / "verification" / "SHA256SUMS"
 HEX40 = re.compile(r"[0-9a-f]{40}")
 HEX64 = re.compile(r"[0-9a-f]{64}")
 WARNING_RE = re.compile(
@@ -98,6 +99,7 @@ def check_public_surface() -> None:
         PAPER / ".zenodo.json",
         PAPER / "verification" / "README.md",
         PAPER / "verification" / "q25-certificate-pin.json",
+        EVIDENCE_MANIFEST,
     ]
     for path in required:
         require(path.is_file(), f"missing public file {path.relative_to(PAPER)}")
@@ -191,6 +193,31 @@ def check_metadata() -> dict[str, object]:
     return pin
 
 
+def check_evidence_hash() -> None:
+    """Require the paper to print the hash of an evidence manifest that holds."""
+    for line in EVIDENCE_MANIFEST.read_text(encoding="utf-8").splitlines():
+        recorded, name = line.split(maxsplit=1)
+        require(
+            Path(name).suffix not in {".tex", ".pdf", ".bib"},
+            f"the evidence manifest lists a manuscript file: {name}",
+        )
+        path = PAPER / name
+        require(path.is_file(), f"evidence file is missing: {name}")
+        require(sha256(path) == recorded, f"{name} differs from the evidence manifest")
+    expected = sha256(EVIDENCE_MANIFEST)
+    printed = [
+        value
+        for source in [PAPER / SOURCE, *sorted((PAPER / "sections").glob("*.tex"))]
+        for value in re.findall(
+            r"\\texttt\{([0-9a-f]{64})\}", source.read_text(encoding="utf-8")
+        )
+    ]
+    require(
+        printed == [expected],
+        f"the paper prints {printed}, but the evidence manifest is {expected}",
+    )
+
+
 def check_certificate_root(root: Path, pin: dict[str, object]) -> None:
     root = root.resolve()
     require(root.is_dir(), f"certificate root does not exist: {root}")
@@ -250,6 +277,7 @@ def main() -> int:
 
     check_public_surface()
     pin = check_metadata()
+    check_evidence_hash()
     if args.certificate_root is not None:
         check_certificate_root(args.certificate_root, pin)
 

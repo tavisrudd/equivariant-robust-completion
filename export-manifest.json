@@ -1,5 +1,5 @@
 {
-  "content_sha256": "6eb8f69dc6b75a83ebe6f87ed145dc83bb396099bd0e3e845b92c5464fc039ec",
+  "content_sha256": "b678b5faf01a1e57c6b269da8d0f776fdb338c93002736a366b1c8b1cfdfde41",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "cbc5ae4e0b9fb45cb9f1ad90b2e3ea9599709f976e2d2ec3e26ab0cdbd031a84",
+      "sha256": "a8c5420bcda8ccfd83433557ff3aadc70bf6238f0d9730d7ca0b40f69326488c",
       "source_blob": null
     },
     {
@@ -65,22 +65,22 @@
       "source_blob": "bd03f7f7e0337d3227d77f533bb9b8fe483c1096"
     },
     {
-      "bytes": 140112,
+      "bytes": 130844,
       "mode": "100644",
       "path": "equivariant-robust-completion.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "b512e6cdde7c1dba3dc13a913ad5b5fad275fc15407072d7d6b34457819ba7bc",
-      "source_blob": "3eb27622166ff68ff5bf2a018e547aecd8df3789"
+      "sha256": "16649b70250c3da0fe719b0868831bb1a30477f09ce0400479ed67445b16bf73",
+      "source_blob": "4136cd235e7c39815cb83433b6e8520a4a377506"
     },
     {
-      "bytes": 3136,
+      "bytes": 3147,
       "mode": "100644",
       "path": "equivariant-robust-completion.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "c57a7f15b9a9e53fc29659238d633bf228723b94371c7d4d77133acf611839af",
-      "source_blob": "3227fb9ff1ed03b6a6a3718564ceeed5f6fbf56b"
+      "sha256": "5554c17b97e3bb4e0c4df2ce69e34a5090e34d0c10bd0c0f1222d2cb28eccfec",
+      "source_blob": "2a147633f9ead3187aafd5f956b00f2ba5bfcead"
     },
     {
       "bytes": 2719,
@@ -119,13 +119,13 @@
       "source_blob": "ac1c349525686e76fa1ae5be74915d537aa1133a"
     },
     {
-      "bytes": 5537,
+      "bytes": 5538,
       "mode": "100644",
       "path": "sections/01-introduction.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "74a44f4bcf6a2f6f3e2a501a24fddbfcfa8a9044ce702a91b0e25b8b849c546b",
-      "source_blob": "2d29dd7797d4778bd930df3f50087848dfb1dd70"
+      "sha256": "a5e7653f60237137898d48d4b2e6aa6ef431b8857e1eaf3d953f3db6bf997638",
+      "source_blob": "0b8f86742e6d2f16eec2d1ae8a723ce698ec79bf"
     },
     {
       "bytes": 2944,
@@ -155,31 +155,31 @@
       "source_blob": "bb9e73537b80ed471507fed5377801884f8db231"
     },
     {
-      "bytes": 13300,
+      "bytes": 13263,
       "mode": "100644",
       "path": "sections/05-eight-arcs-q25.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "9fdc7c57802d3db3e54b9d930fe7c6b725a2af6af626047fb5fc358b2e05845a",
-      "source_blob": "6e98394528e894923c543ef3eeb7289d1a58e46a"
+      "sha256": "23e909167738505d96134ea43503be1e0d363fdb51a112e9834c80a716243c13",
+      "source_blob": "d44be822a098d10b273eb239a34916cfa2a5db1e"
     },
     {
-      "bytes": 6722,
+      "bytes": 6734,
       "mode": "100644",
       "path": "sections/06-robust-repair.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "8833825b6784c88802465e4bda6b89fa79977ceb8619cc8c797c9f487c1d44e8",
-      "source_blob": "a3ee845690a03193918e690312b7a30bc53c8ac2"
+      "sha256": "e3509f34016c7b43e924a48473406df1705e7b6cdd5bec421058fca53366dfa5",
+      "source_blob": "eec12a3c71de2cdbff1f8b2720e13a648cb0e15d"
     },
     {
-      "bytes": 8089,
+      "bytes": 988,
       "mode": "100644",
       "path": "sections/07-formal-verification.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "4b9f7e65ce2782678d44e23c2388fcf1daed552eb84f45e3420af031d0d44275",
-      "source_blob": "adb3e9aa041a1b5eb82d6a3132b50bef1a36ee21"
+      "sha256": "f62db078ce53dd82e34aa09b753158a8e37ef7c0b42a8e32c2e4f391f4d8dcc6",
+      "source_blob": "ac316aabff8164e2bd5b54f2f108bb698b5eeaa4"
     },
     {
       "bytes": 1275,
@@ -191,13 +191,22 @@
       "source_blob": "2494204f850bb6e88408c818ed0733b27f70c714"
     },
     {
-      "bytes": 2874,
+      "bytes": 9949,
       "mode": "100644",
       "path": "verification/README.md",
       "rewrites": [],
       "role": "verification",
-      "sha256": "73f981491eebd832dc32d9ec771d2a6341bda2fc1a035b4202f5f71a73c83a1e",
-      "source_blob": "715e5c6ac132c08ab6731c9a5a46a0f753f0ba47"
+      "sha256": "2fb3b9f46e5ea19818dd65465e561758ea951ca605ef47ddbd495b2cc02ad018",
+      "source_blob": "1a96c8ab8f3b5efe467630970bd47759bac5281c"
+    },
+    {
+      "bytes": 193,
+      "mode": "100644",
+      "path": "verification/SHA256SUMS",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "760f2e907b3c55839b1df1d93662a4866d3c458a6ac401cc246f6270a88c79e4",
+      "source_blob": "b94bac94ea3b3e797ccdd49a25040f4f318593f4"
     },
     {
       "bytes": 1356,
@@ -209,13 +218,13 @@
       "source_blob": "edd1dcb51240e6b87d59f1ff2fe14033e2c14a27"
     },
     {
-      "bytes": 9109,
+      "bytes": 10220,
       "mode": "100644",
       "path": "verification/verify_release.py",
       "rewrites": [],
       "role": "verification",
-      "sha256": "14d910513ce506b4f281201ddaa250faac16485c87f7811d05695905ad015d7d",
-      "source_blob": "031727ed45e42f541e0ab4e4a6b9eaa931d5d299"
+      "sha256": "c514a84a4b723ad96a859d53b68631af470b8ccd66c944fdeb2a5a94e31e7c18",
+      "source_blob": "77ed4b9b946981fe966150c4f9219307a0bd7f38"
     }
   ],
   "github": "tavisrudd/equivariant-robust-completion",
