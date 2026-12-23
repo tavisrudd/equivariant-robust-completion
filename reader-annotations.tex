@@ -1,0 +1,34 @@
+% Links for the online Reader.
+%
+% The Reader shows the paper as it is written.  The macros below print nothing
+% and hold labels, numbers and addresses only, so that the links between its
+% parts have one home, beside what they connect.  Each belongs to the last
+% \label before it.
+%
+%   \ReaderPartOf{label}        this section is part of the proof of that result;
+%   \ReaderCites{keys}          the sources this result or section uses;
+%   \ReaderFocus{label}         the result to show beside this section;
+%   \ReaderPlate{number}        the plate of the visual guide to show here;
+%   \ReaderInteractive{name}   the figure that the reader can work, interactive/name.html
+%                               of the paper, shown at this place, with or without a plate;
+%   \ReaderFormerly{anchors}    earlier web addresses of this place;
+%   \ReaderScope{anchor}{name} ... \ReaderScopeEnd
+%                               a passage in which a letter has a local meaning;
+%   \ReaderFigure{text}         the diagram that follows, described for readers
+%                               who cannot see it.
+%
+% \uses and \proves follow the Lean blueprint system of P. Massot.  \uses lists
+% labels: inside a statement the conceptual context, elsewhere what the argument
+% needs.  \proves{label} stands where a proof without an environment of its own
+% ends, and a \uses directly after it belongs to that proof.
+\providecommand{\uses}[1]{}
+\providecommand{\proves}[1]{}
+\newcommand{\ReaderPartOf}[1]{}
+\newcommand{\ReaderCites}[1]{}
+\newcommand{\ReaderFocus}[1]{}
+\newcommand{\ReaderPlate}[1]{}
+\newcommand{\ReaderInteractive}[1]{}
+\newcommand{\ReaderFormerly}[1]{}
+\newcommand{\ReaderScope}[2]{}
+\newcommand{\ReaderScopeEnd}{}
+\newcommand{\ReaderFigure}[1]{}

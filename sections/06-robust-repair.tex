@@ -1,10 +1,11 @@
-\section{General robust repair}
+\section{General robust repair}\label{sec:repair}
+\ReaderCites{NgWild2001}
 
 The profile envelope and parameterized exchange theorem are the general
 repair statements of the paper.  We first record a secondary saturation
 consequence of the carrier criterion, then derive those two results.
 
-\subsection*{A saturation consequence}
+\subsection*{A saturation consequence}\label{subsec:saturation}
 
 Call an invariant arc \emph{pair-saturated} if it has no legal conjugate-pair
 extension.  This is weaker than ordinary completeness.
@@ -19,6 +20,7 @@ $\PG(2,s^2)$ admits a conjugate-pair extension.
 \end{corollary}
 
 \begin{proof}
+\uses{lem:empty-lines,eq:M,thm:pair-criterion}%
 If every fixed line is occupied, Lemma~\ref{lem:empty-lines} gives
 $s^2+s+1=f(s+1)-\binom f2+e$.  Substituting $2e=k-f$ and completing the
 square gives the occupation identity
@@ -40,7 +42,7 @@ For $k=8$, one has $M\le12<N$ when $s\ge7$.  Full occupation is impossible
 because $8<s^2+1$, so Theorem~\ref{thm:pair-criterion} applies.
 \end{proof}
 
-\subsection*{Profile envelope and robust exchange}
+\subsection*{Profile envelope and robust exchange}\label{subsec:envelope}
 
 \begin{theorem}[Five-profile lower envelope]\label{thm:profile-envelope}
 Let $s\ge7$ and let $D$ be a $\phi$-invariant eight-arc with profile
@@ -62,9 +64,10 @@ For the certified first-order envelope $L(s)=\min_f L_f(s)$,
 and $L(s)=L_8(s)$ for every $s\ge10$.  The minimizing profiles are therefore
 $f=4$ at $s=7$, $f=6$ at $s=8,9$, and $f=8$ for $s\ge10$.
 In particular, $\Npair(D)\ge319$ for every $s\ge7$.
-\end{theorem}
+\end{theorem}\ReaderInteractive{envelope}
 
 \begin{proof}
+\uses{lem:empty-lines,eq:M,thm:pair-criterion}%
 Substituting the five solutions of $8=f+2e$ into
 \eqref{eq:E} and \eqref{eq:M} gives the displayed values of
 $E_f$, $M_f$, and hence $L_f=E_f(N-M_f)$ by
@@ -94,12 +97,14 @@ also checked in Lean; see Appendix~\ref{sec:formalization}.
 
 \begin{corollary}[Quantitative alternate-orbit repair]
 \label{cor:alternate-repair}
+\uses{def:alternate-repair}
 Let $s\ge7$ be a prime power.  If $A$ is a $\phi$-invariant ten-arc in
 $\PG(2,s^2)$ and $O\subseteq A$ is any selected nonfixed conjugate orbit,
 then deleting $O$ leaves at least $318$ alternate-orbit repairs.
 \end{corollary}
 
 \begin{proof}
+\uses{thm:profile-envelope}%
 Put $D=A\setminus O$.  Then $D$ is an invariant eight-arc, and $O$ is one
 of its legal conjugate-pair extensions.  Theorem~\ref{thm:profile-envelope}
 gives $\Npair(D)\ge319$.  Excluding $O$ leaves at least $318$ different
@@ -108,6 +113,7 @@ legal pairs.
 
 \begin{theorem}[Parameterized robust equivariant exchange]
 \label{thm:parameterized-repair}
+\uses{def:alternate-repair}
 Let $s\ge3$ be a prime power, let $k\ge1$, and let $r\ge0$.  Put
 \[
   N(s)=\frac{s(s-1)}2,
@@ -128,6 +134,7 @@ alternate repair.
 \end{theorem}
 
 \begin{proof}
+\uses{lem:empty-lines,thm:pair-criterion,eq:M}%
 For a remainder profile $k=f+2e$, the noninvariant old-secant obstruction is
 \[
   M=f e+e(e-1)=e(k-e-1).
@@ -135,7 +142,8 @@ For a remainder profile $k=f+2e$, the noninvariant old-secant obstruction is
 The concave quadratic has the exact profile maximum
 $M\le W(k)$: equality is attained by $f=0$ when $k$ is even and by $f=1$
 when $k$ is odd.  Condition~\eqref{eq:repair-phase} implies $k\le2s+1$.
-For $s\ge3$ this gives $k<s^2+1$; the completed-square occupation identity
+For $s\ge3$ this gives $k<s^2+1$; the completed-square occupation identity,
+for the number $E_{\mathrm{occ}}=s^2+s+1-E$ of occupied fixed lines,
 \[
   2E_{\mathrm{occ}}=(s+1)^2+k-(f-s-1)^2
 \]
@@ -164,6 +172,7 @@ its Frobenius conjugate.
 The case $s=5$ is Theorem~\ref{thm:q25}.  There is no prime power strictly
 between $5$ and $7$, and the final assertion of
 Corollary~\ref{cor:saturation} treats every $s\ge7$.
+\uses{thm:q25,cor:saturation}%
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:main}]

@@ -237,7 +237,7 @@ def deterministic_environment() -> dict[str, str]:
 
 
 def build_pdf(build_root: Path) -> bytes:
-    for name in (SOURCE, "refs.bib"):
+    for name in (SOURCE, "refs.bib", "reader-annotations.tex"):
         shutil.copy2(PAPER / name, build_root / name)
     shutil.copytree(PAPER / "sections", build_root / "sections")
     shutil.copytree(PAPER / "figures", build_root / "figures")

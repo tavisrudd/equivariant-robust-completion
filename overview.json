@@ -1,0 +1,45 @@
+{
+  "context": "An arc is a set of points of a plane with no three on a line. The paper takes an [arc](term:arc) over a quadratic extension that the [Frobenius map](term:frobenius) sends to itself, and asks when it can grow by a new point together with that point's image. It counts such [legal pairs](term:legal-pair) on each line that the map preserves and the arc misses, and corrects the count exactly where two effects make it too pessimistic.",
+  "results": [
+    ["thm:main", "Every invariant eight-arc over a base field of order at least five extends by a conjugate pair."],
+    ["thm:parameterized-repair", "For base order \\(s\\ge3\\): if \\(\\lfloor(k-1)^2/4\\rfloor+r+1\\le s(s-1)/2\\), deleting any nonfixed conjugate pair from an invariant \\((k+2)\\)-arc leaves at least \\(r\\) other repairs."]
+  ],
+  "matters": [
+    "The same count gives [repairs](term:repair): over a base field of order at least five, delete one conjugate pair from an invariant ten-arc and another pair can replace it.",
+    "A profile records how many points of the arc the map fixes and how many conjugate pairs it has. At base order 5, so over the field with 25 elements, the structural arguments do not settle the profile with two fixed points and three pairs: the [line-by-line bound](result:thm:pair-criterion) is zero there, and a finite computation finds the [exact minimum](result:prop:f2).",
+    "Figure 1 of the paper shows the two effects that the [exact balance](result:prop:linewise) records on one line."
+  ],
+  "related": [
+    {"paper": "clebsch-rigidity", "relation": "Corollary 3.2 counts the conjugate-pair extensions of the Clebsch hexagon, the six-arc studied there, over the field with 121 elements."}
+  ],
+  "figure": {
+    "title": "One line missing the arc, ten candidate pairs",
+    "text": "An example of the theorem over the field with 25 elements, for arcs with two fixed points. Choose an example arc, one of its 17 fixed lines that miss the arc, and then a candidate pair to see which secants strike it. The survivors over all 17 lines add up to the number of legal pairs, which for this profile is at least 32."
+  },
+  "terms": {
+    "arc": {
+      "title": "Arc",
+      "text": "A set of points of a projective plane with no three on one line. A \\(k\\)-arc has \\(k\\) points; a line through two of them is a secant.",
+      "pictures": [],
+      "more": {"text": "Arcs in projective planes", "url": "https://en.wikipedia.org/wiki/Arc_(projective_geometry)"}
+    },
+    "frobenius": {
+      "title": "Quadratic Frobenius",
+      "text": "The map \\(\\phi\\) that raises every coordinate to the power \\(s\\) in the plane over the field with \\(s^2\\) elements. Applying it twice does nothing. The points it fixes form the smaller plane over the field with \\(s\\) elements.",
+      "pictures": [],
+      "more": {"text": "Frobenius endomorphism", "url": "https://en.wikipedia.org/wiki/Frobenius_endomorphism"}
+    },
+    "legal-pair": {
+      "title": "Legal conjugate pair",
+      "text": "A point moved by \\(\\phi\\) together with its image, such that adding both to the arc still leaves no three points on a line. The two points lie on one fixed line, their mate line.",
+      "pictures": [],
+      "more": {"text": "Conjugate points and Baer subplanes", "url": "https://en.wikipedia.org/wiki/Baer_subplane"}
+    },
+    "repair": {
+      "title": "Alternate-orbit repair",
+      "text": "After a conjugate pair is deleted from an invariant arc, a repair adds a different legal pair to what remains. This changes the set of columns of the associated code; it is not erasure decoding.",
+      "pictures": [],
+      "more": {"text": "MDS codes", "url": "https://en.wikipedia.org/wiki/Singleton_bound#MDS_codes"}
+    }
+  }
+}

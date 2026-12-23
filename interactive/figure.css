@@ -1,0 +1,27 @@
+.erc .erc-lines button { padding:.3em .4em }
+.erc .erc-carrier { display:block; width:100%; max-width:30em; height:auto; margin:.4em auto; overflow:visible }
+.erc .erc-carrier text { fill:var(--ink) }
+#reader .figure-body.erc .erc-carrier text.erc-away,
+.erc .erc-carrier text.erc-away { fill:var(--rust) }
+#reader .figure-body.erc .erc-carrier text.erc-on,
+.erc .erc-carrier text.erc-on { fill:var(--blue) }
+.erc .erc-carrier line { fill:none }
+.erc .erc-carrier .erc-edge { stroke:var(--muted); stroke-width:1.1 }
+.erc .erc-carrier .erc-collide { stroke:var(--rust); stroke-width:1.3; stroke-dasharray:5 3 }
+.erc .erc-carrier .erc-picked-edge { stroke:var(--blue); stroke-width:2.6 }
+.erc .erc-carrier .erc-centre { fill:var(--rust) }
+.erc .erc-carrier .erc-pair { cursor:pointer }
+.erc .erc-carrier .erc-pair rect { fill:transparent; stroke:transparent; stroke-width:1.5 }
+.erc .erc-carrier .erc-pair circle { fill:var(--rust); stroke:var(--rust); stroke-width:1.5 }
+.erc .erc-carrier .erc-free circle { fill:var(--paper); stroke:var(--blue) }
+#reader .figure-body.erc .erc-carrier .erc-free text,
+.erc .erc-carrier .erc-free text { fill:var(--blue) }
+.erc .erc-carrier .erc-pair:hover rect,
+.erc .erc-carrier .erc-sel rect { stroke:var(--blue) }
+.erc .erc-carrier .erc-pair:focus-visible { outline:none }
+.erc .erc-carrier .erc-pair:focus-visible rect { stroke:var(--ink); stroke-width:2.5 }
+.erc .erc-picked { min-height:3em }
+.erc table { width:100% }
+.erc .erc-barcell { width:28% }
+.erc .erc-bar { display:block; height:.6em; background:var(--blue) }
+.erc .erc-least .erc-bar { background:var(--rust) }

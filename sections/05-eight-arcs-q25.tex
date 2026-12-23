@@ -1,4 +1,5 @@
 \section{Eight-arcs over \texorpdfstring{$\F_{25}$}{F25}}\label{sec:q25}
+\ReaderCites{MarcuginiMilaniPambianco2007,CoolsaetSticker2009}
 
 We now take $s=5$, so each empty fixed line carries $N=10$ candidate
 pairs.  The profile of an invariant eight-arc is
@@ -30,7 +31,7 @@ Here $L=\Npair(\cC)$.}
 \label{tab:q25-profiles}
 \end{table}
 
-\subsection*{The four structural profiles}
+\subsection*{The four structural profiles}\label{subsec:structural}
 
 The following simple center estimate is useful.  A secant orbit joining
 two distinct selected conjugate pairs has a fixed center that lies on
@@ -54,6 +55,7 @@ Let $\cC$ be an invariant eight-arc in $\PG(2,25)$.
 \end{proposition}
 
 \begin{proof}
+\uses{lem:empty-lines,eq:M,thm:pair-criterion,eq:cross-invisible,cor:aggregate}%
 For $(f,e)=(8,0)$ one has $(E,M)=(11,0)$, and for $(6,1)$ one has
 $(E,M)=(9,6)$.  Theorem~\ref{thm:pair-criterion} gives $110$ and $36$.
 
@@ -106,6 +108,7 @@ Finally, \eqref{eq:aggregate} gives
 
 \begin{corollary}[Nonexceptional order-five alternate repair]
 \label{cor:q25-nonexceptional-repair}
+\uses{def:alternate-repair}
 Let $A$ be an invariant ten-arc in $\PG(2,25)$, let $O\subseteq A$ be a
 selected nonfixed conjugate orbit, and put $D=A\setminus O$.  If the fixed
 point count of $D$ is $f=0,4,6,8$, then this deletion has at least
@@ -117,13 +120,15 @@ The set $D$ is an invariant eight-arc and $O$ is one of its legal
 conjugate-pair extensions.  Proposition~\ref{prop:four-profiles} gives the
 four total legal-pair bounds $5,4,36,110$.  Removing the one possibility
 $O$ gives the asserted alternate counts.
+\uses{prop:four-profiles}%
 \end{proof}
 
 The remaining profile $(f,e)=(2,3)$ has $(E,M,N)=(17,12,10)$.  The center
 estimate gives $B\ge18$, but the aggregate identity would still require a
 further collision estimate.  We close this profile by a finite reduction.
 
-\subsection*{The exceptional two-fixed-point profile}
+\subsection*{The exceptional two-fixed-point profile}\label{subsec:exceptional}
+\ReaderFocus{prop:f2}
 
 We first fix the equivalence used in the equality statement.  Put
 \[
@@ -151,9 +156,10 @@ the configurations attaining equality form exactly five $G$-orbits, of sizes
 \]
 Their disjoint union has size $1600$.  Every normalized configuration
 outside this union has at least $33$ legal pairs.
-\end{proposition}
+\end{proposition}\ReaderInteractive{carrier}
 
 \begin{proof}[Computer-assisted proof, kernel checked]
+\uses{def:legal-pair,eq:residual-action,cor:aggregate,sec:formalization,lem:empty-lines,eq:M}%
 Represent $\F_{25}$ as $\F_5[\omega]/(\omega^2-2)$, so
 $\phi(\omega)=-\omega$.  We first spell out the reduction to the certified
 row set.  Order the two selected fixed points.  Representatives of them are
@@ -218,10 +224,12 @@ projectivity used above bijects the candidate pairs and preserves freshness
 and determinants, so this equality and the legal-pair count transport in
 both directions.
 
+\ReaderScope{scope-aggregate}{the aggregate identity}
 Here $(E,M,N)=(17,12,10)$, so \eqref{eq:aggregate} reads
 $L=B+R-34$ and the target is the coupled inequality $B+R\ge66$.
 The proof of this coupled inequality uses the finite layer below; separate
 bounds on invisible centers and collision moments do not prove it.
+\ReaderScopeEnd
 
 Among the determinant-valid rows, the residual cover has $1{,}189$
 class representatives.  Kernel-checked composition certificates
@@ -262,10 +270,12 @@ fresh nonfixed conjugate-pair extensions.
 The fixed-point count is even and at most eight.  Proposition
 \ref{prop:four-profiles} gives respective lower bounds $5,4,36,110$ for
 $f=0,4,6,8$, and Proposition~\ref{prop:f2} gives $32$ for $f=2$.
+\uses{prop:four-profiles,prop:f2}%
 \end{proof}
 
 \begin{corollary}[Uniform order-five alternate repair]
 \label{cor:q25-uniform-repair}
+\uses{def:alternate-repair}
 Let $A$ be an invariant ten-arc in $\PG(2,25)$ and let $O\subseteq A$ be
 any selected nonfixed conjugate orbit.  After deleting $O$, at least one
 different legal conjugate orbit repairs the arc; in fact at least three do.
@@ -275,6 +285,7 @@ different legal conjugate orbit repairs the arc; in fact at least three do.
 The remainder $D=A\setminus O$ is an invariant eight-arc, and $O$ is one
 of its legal conjugate-pair extensions.  Theorem~\ref{thm:q25} supplies at
 least four legal pairs for $D$, so at least three are different from $O$.
+\uses{thm:q25}%
 \end{proof}
 
 The complete-arc classifications in
@@ -286,6 +297,7 @@ set Frobenius-stable nor ensures that a legal point and its conjugate are
 jointly legal.
 
 \begin{remark}[Scope of the equality classification]\label{rem:census}
+\uses{prop:f2}
 Proposition~\ref{prop:f2} classifies equality up to normalization: it says
 that, after ordering its fixed points, a base-field collineation sends an
 equality case into the certified $1600$-element union of five $G$-orbits.

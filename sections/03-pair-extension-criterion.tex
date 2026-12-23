@@ -1,4 +1,4 @@
-\section{The quantitative pair-extension criterion}
+\section{The quantitative pair-extension criterion}\label{sec:criterion}
 
 The mate-line decomposition now turns the extension problem into one count:
 empty fixed lines are the carriers, and nonfixed secant orbits are the only
@@ -6,6 +6,7 @@ first-order obstructions on them.
 
 \begin{theorem}[Quadratic pair-extension criterion]
 \label{thm:pair-criterion}
+\uses{lem:empty-lines,eq:M,def:legal-pair}
 Let $\cC$ be a $\phi$-invariant $k$-arc in $\PG(2,s^2)$ with profile
 $k=f+2e$.  With $E$, $N$, and $M$ as in
 \eqref{eq:E} and \eqref{eq:M},
@@ -18,6 +19,7 @@ extension.
 \end{theorem}
 
 \begin{proof}
+\uses{lem:pair-test,eq:M}%
 Fix $\ell\in\cE$.  It carries exactly $N$ candidate conjugate pairs.  A
 fixed old secant meets $\ell$ in a fixed point and destroys no nonfixed
 candidate.  Consider a nonfixed old secant orbit $\{m,\phi(m)\}$.  Unless
@@ -34,6 +36,7 @@ line.  Summing over the $E$ carriers proves \eqref{eq:uniform-lower}.
 
 \begin{corollary}[The Clebsch hexagon over the quadratic extension]
 \label{cor:clebsch-pair-extension}
+\ReaderCites{RuddClebschRigidity2026}\uses{def:legal-pair,def:alternate-repair}
 Let $H\subseteq\PG(2,11)$ be a Clebsch hexagon, viewed as a
 Frobenius-invariant six-arc in $\PG(2,11^2)$
 \cite{RuddClebschRigidity2026}.  Then
@@ -48,6 +51,7 @@ $[8,3,6]_{121}$ MDS codes.
 \end{corollary}
 
 \begin{proof}
+\uses{lem:empty-lines,lem:pair-test,eq:M}%
 Here $(s,f,e)=(11,6,0)$.  There are
 \[
  E=11^2+11+1-\left(6\cdot12-\binom62\right)=76
@@ -60,7 +64,9 @@ equality rather than only the lower bound.  Excluding the selected pair
 $Q$ leaves $4180-1$ alternatives.
 \end{proof}
 
-\begin{remark}
+\begin{remark}\label{rem:clebsch-rationality}
+\uses{cor:clebsch-pair-extension}
+\ReaderCites{RuddClebschRigidity2026}
 The count in Corollary~\ref{cor:clebsch-pair-extension} uses only that $H$
 is a six-arc rational over $\F_{11}$; it is not another characterization of
 the Clebsch class.  Its role is to show how the exceptional code studied in

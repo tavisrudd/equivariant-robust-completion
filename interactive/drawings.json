@@ -1,0 +1,22 @@
+{
+  "fig:mate-line-correction": {
+    "kind": "svg",
+    "number": 1,
+    "clip": [119, 293, 480, 411],
+    "alt": "Two panels on an empty fixed line: an orbit whose fixed center lies on the line charges no candidate pair; two visible orbits charge the same pair.",
+    "file": "mate-line-correction.svg",
+    "palette": {"0000a6": "blue", "a60000": "rust", "a6a6a6": "muted"},
+    "symbols": {
+      "ℓ": ["sec:collision", "\\ell"],
+      "C(?=m|=)": ["sec:collision", "C"],
+      "C1": ["sec:collision", "C_1"],
+      "C2": ["sec:collision", "C_2"],
+      "m(?=[ϕ∩)])": ["sec:collision", "m"],
+      "m1": ["sec:collision", "m_1"],
+      "m2": ["sec:collision", "m_2"],
+      "q(?=[ϕ),}])": ["sec:collision", "q"],
+      "Q(?==)": ["sec:collision", "Q"],
+      "ϕ": ["paper-start", "\\phi"]
+    }
+  }
+}

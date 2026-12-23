@@ -4,7 +4,7 @@ export FORCE_SOURCE_DATE = 1
 TECTONIC ?= nix develop .\#manuscript --command tectonic
 PYSHELL ?= nix develop .\#manuscript --command python3
 SOURCE := equivariant-robust-completion.tex
-SOURCE_DEPS := refs.bib sections/*.tex figures/*.tex
+SOURCE_DEPS := refs.bib reader-annotations.tex sections/*.tex figures/*.tex
 LOG := equivariant-robust-completion.log
 
 .PHONY: all check manuscript warnings update-pdf

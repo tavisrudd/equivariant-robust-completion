@@ -1,4 +1,5 @@
-\section{Introduction}
+\section{Introduction}\label{sec:intro}
+\ReaderCites{LunelliSce1964,BallLavrauw2019,Hirschfeld1998,Martin1967}
 
 An arc in a projective plane is a set of points no three of which are
 collinear.  Ordinary completeness asks whether one further point can be
@@ -25,6 +26,7 @@ code.
 
 \begin{theorem}[Robust extension of invariant eight-arcs]
 \label{thm:main}
+\uses{def:legal-pair,def:alternate-repair}
 Let $s\ge5$ be a prime power.  Every $\phi$-invariant eight-arc in
 $\PG(2,s^2)$ admits a fresh nonfixed conjugate-pair extension.  More
 precisely:
@@ -36,7 +38,7 @@ precisely:
       any selected nonfixed orbit from an invariant ten-arc leaves at least
       $318$ alternate repairs.
 \end{enumerate}
-\end{theorem}
+\end{theorem}\uses{cor:all-orders,thm:q25,cor:q25-uniform-repair,prop:f2,thm:profile-envelope,cor:alternate-repair}\ReaderInteractive{carrier}
 
 The proof has one organizing mechanism.  A nonfixed pair lies on a unique
 fixed mate line, and a legal pair must lie on a fixed line disjoint from the
@@ -49,8 +51,9 @@ the same pair.
 
 The argument first proves the carrier count and its exact correction.  For
 $s\ge7$ those structural bounds imply Theorem~\ref{thm:main}(ii).  At $s=5$
-one profile lies beyond the first-order range; two projective normalizations
-reduce it to a finite residual problem.  Proposition~\ref{prop:f2} gives the
+three fixed-point profiles lie beyond the first-order range, and only the
+profile with two fixed points and three conjugate pairs escapes the structural
+bounds; two projective normalizations reduce it to a finite residual problem.  Proposition~\ref{prop:f2} gives the
 exact minimum $32$ in that profile and classifies its normalized equality
 cases.  Combining it with the four structural profiles proves
 Theorem~\ref{thm:main}(i).
@@ -72,7 +75,8 @@ The classical inputs are point and line counts in a projective plane, the
 fixed Baer subplane, Hilbert--90 normalization, and secant counting; see
 Hirschfeld~\cite{Hirschfeld1998} and Martin~\cite{Martin1967}.
 
-\subsection*{Prior art and claim boundary}
+\subsection*{Prior art and claim boundary}\label{sec:prior}
+\ReaderCites{BakerWantz2005,Jungnickel1987,Ueberberg1997,Dye1991,BlokhuisSeressWilbrink1992,Alderson2005,AldersonBruenSilverman2007,Alderson2026,LopezMaisnerNartXarles2002}
 
 Baker and Wantz~\cite{BakerWantz2005} use Frobenius-invariant arcs in the
 Hughes plane and, in a maximality argument, consider a point together with
